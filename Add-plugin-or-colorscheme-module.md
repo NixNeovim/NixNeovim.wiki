@@ -1,4 +1,4 @@
-### The template files
+## The template files
 
 All new plugins should be based on the `plugin_template_minimal.nix`.
 The `plugin_template.nix` is my first attempt to write template and has some more comments that explain things, but for most new plugins the `plugin_template_minimal.nix` should be enough.
@@ -7,7 +7,7 @@ Copy the template file to the appropriate directory.
 If your new module is a colorscheme, move it to `src/colorschemes`, most other plugins should be placed in `src/plugins`.
 In `src/environments` we have some special modules that bundle plugins specifically for one language.
 
-### Editing the module template
+## Editing the module template
 
 The main three changes you have to make are filling-out the `name` and `pluginUrl` variales at the top, and adding the nix package for the plugin to the `extraPlugins` list at the bottom.
 These are the minimal changes that the plugin will compile.
@@ -29,7 +29,7 @@ For an example, please see [here](https://github.com/NixNeovim/NixNeovim/blob/2f
 
 For more details on the `mkLuaPlugin` function, please see [here](https://github.com/NixNeovim/NixNeovim/wiki/The-%60mkLuaPlugin%60-function)
 
-#### Testing your changes
+## Testing your changes
 
 After you are done with the new module, you should add a test for your plugin.
 This is not strictly necessary, and not always useful, but highly recommended in most cases.
