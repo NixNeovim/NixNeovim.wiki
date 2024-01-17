@@ -31,9 +31,9 @@ This does not always directly show what's the issue, but it should be a hint in 
 The following tests are available:
 
 - `nix build -L .#checks.x86_64-linux.basic-colorschemes` # Runs a very basic check on all color scheme modules
-- `nix build -L .#checks.x86_64-linux.basic-group1` # Runs a very basic check on all plugins that start with a letter in the range `a - i`
-- `nix build -L .#checks.x86_64-linux.basic-group2` # Runs a very basic check on all plugins that start with a letter in the range `j - r`
-- `nix build -L .#checks.x86_64-linux.basic-group3` # Runs a very basic check on all plugins that start with a letter in the range `s - z`
+- `nix build -L .#checks.x86_64-linux.basic-group1` # Very basic check on all plugins in the range `a - i`
+- `nix build -L .#checks.x86_64-linux.basic-group2` # Very basic check on all plugins in the range `j - r`
+- `nix build -L .#checks.x86_64-linux.basic-group3` # Very basic check on all plugins in the range `s - z`
 - `nix build -L .#checks.x86_64-linux.plugins` # Runs all tests in `tests/integration/plugins`
 - `nix build -L .#checks.x86_64-linux.colorschemes` # Runs all tests in `tests/integration/colorschemes`
 - `nix build -L .#checks.x86_64-linux.neovim` # Runs the test `tests/integration/neovim.nix` and `tests/integration/neovim-use-plugin-defaults.nix`
