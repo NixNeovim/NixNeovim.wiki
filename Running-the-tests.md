@@ -21,6 +21,9 @@ This does not check if the outputted config does actually apply the configuratio
 It only checks if there are any errors when the respective plugin is enabled and Neovim is started.
 The basic checks are only meant as a minimal check and do not replace manually written test modules.
 
+Putting all basic plugin checks in one group would take a lot of RAM, which would cause problems especially when running the tests in the Github Action.
+Therefore, we split them up into three groups.
+
 #### When a test fails
 
 When a test fails, it will print some information about the current Neovim config and why the test failed.
