@@ -13,7 +13,3 @@ The most important inputs are:
  - `extraPackages`: Place packages here that the plugin depends on. For example, `nvim-jqx` depends on `jq` to be installed on your system. Specify such dependencies here.
 - `extraConfigLua`/`extraConfigVim`: Define additional code that should be place in the Neovim config file.
 
-## How it works
-
-The `mkLuaPlugin` function takes inputs like the name of the plugin, a URL to the project of the plugin, the corresponding nix package, and extra code in vim script or Lua code.
-Then it 
